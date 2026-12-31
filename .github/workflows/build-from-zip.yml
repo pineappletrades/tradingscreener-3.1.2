@@ -1,6 +1,6 @@
 name: Build Windows app
 
-# Builds "Goyim Screener.exe" from the .zip in the main folder of this repo (any name, keep only one zip).
+# Builds "Trading Screener.exe" from the .zip in the main folder of this repo (any name, keep only one zip).
 # To update: delete the old zip, upload the new one, and commit.
 # Download the app from: Actions tab -> latest run -> Artifacts -> Windows-app
 
@@ -43,7 +43,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt pyinstaller
 
-      - name: Build Goyim Screener.exe
+      - name: Build Trading Screener.exe
         run: |
           cd $env:APPDIR
           pyinstaller build/ema_zone.spec --noconfirm --clean
